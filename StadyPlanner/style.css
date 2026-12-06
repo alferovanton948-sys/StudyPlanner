@@ -1,0 +1,126 @@
+    *{
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #0f172a;
+        color: #e2e8f0;
+    }
+
+    header {
+        background: linear-gradient(135deg, #2563eb, #4338ca);
+        padding: 35px 20px;
+        text-align: center;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 36px;
+    }
+
+    header p {
+        color: #dbeafe;
+    }
+
+    .container {
+        max-width: 1000px;
+        margin: 30px auto;
+        padding: 0 20px;
+    }
+
+    section {
+        background: #1e293b;
+        padding: 25px;
+        margin-bottom: 25px;
+        border-radius: 12px;
+        border: 1px solid #334155;
+    }
+
+    h2 {
+        margin-top: 0;
+    }
+
+    input,
+    select,
+    button {
+        padding: 12px;
+        margin: 5px 0;
+        border-radius: 8px;
+        font-size: 15px;
+    }
+
+    input,
+    select {
+        width: 100%;
+        background: #0f172a;
+        color: white;
+        border: 1px solid #475569;
+        color-scheme: dark;
+    }
+
+    button {
+        background: #2563eb;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #1d4ed8;
+    }
+
+    #addTask {
+        width: 100%;
+    }
+
+    .statistics {
+        display: flex;
+        gap: 25px;
+        margin: 20px 0;
+        color: #94a3b8;
+    }
+
+    #taskList {
+        list-style: none;
+        padding: 0;
+    }
+
+    #taskList li {
+        background: #334155;
+        padding: 15px;
+        margin-bottom: 12px;
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .completed {
+        opacity: 0.6;
+    }
+
+    .completed .task-title {
+        text-decoration: line-through;
+    }
+
+    .delete-btn {
+        background: #dc2626;
+    }
+
+    .edit-btn {
+        background: #d97706;
+    }
+
+    .complete-btn {
+        background: #16a34a;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        color: #94a3b8;
+    }

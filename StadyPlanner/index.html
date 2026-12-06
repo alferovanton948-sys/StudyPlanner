@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyPlanner</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>StudyPlanner</h1>
+        <p>Планувальник навчальних завдань</p>
+    </header>
+
+    <main class="container">
+
+        <section class="task-form">
+            <h2>Нове завдання</h2>
+
+            <input type="text" id="taskInput" placeholder="Назва завдання">
+
+            <input type="date" id="taskDate">
+
+            <select id="taskPriority">
+                <option value="Низький">Низький пріоритет</option>
+                <option value="Середній">Середній пріоритет</option>
+                <option value="Високий">Високий пріоритет</option>
+            </select>
+
+            <button id="addTask">Додати завдання</button>
+        </section>
+
+        <section class="task-section">
+            <h2>Мої завдання</h2>
+
+            <input type="search" id="searchInput" placeholder="Пошук завдань...">
+
+            <div class="statistics">
+                <span>Усього: <b id="totalTasks">0</b></span>
+                <span>Виконано: <b id="completedTasks">0</b></span>
+            </div>
+
+            <ul id="taskList"></ul>
+        </section>
+
+    </main>
+
+    <footer>
+        StudyPlanner — 2026
+    </footer>
